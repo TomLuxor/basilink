@@ -1,7 +1,7 @@
 {
   "provider": "openrouteservice, profile driving-car",
   "attribution": "© openrouteservice.org by HeiGIT | Map data © OpenStreetMap contributors",
-  "computedOn": "2026-11-23",
+  "computedOn": "2026-12-01",
   "routes": {
     "adullam-basel__adullam-riehen": {
       "distanceM": 7714,
@@ -17,7 +17,7 @@
     },
     "adullam-basel__felix-platter": {
       "distanceM": 1672,
-      "durationS": 217
+      "durationS": 223
     },
     "adullam-basel__ksbl-bruderholz": {
       "distanceM": 5288,
@@ -37,7 +37,7 @@
     },
     "adullam-basel__rehab-basel": {
       "distanceM": 3122,
-      "durationS": 429
+      "durationS": 435
     },
     "adullam-basel__schmerzklinik": {
       "distanceM": 2403,
@@ -57,15 +57,15 @@
     },
     "adullam-basel__upk": {
       "distanceM": 3019,
-      "durationS": 411
+      "durationS": 417
     },
     "adullam-basel__usb": {
-      "distanceM": 637,
-      "durationS": 106
+      "distanceM": 638,
+      "durationS": 107
     },
     "adullam-basel__viollier-allschwil": {
       "distanceM": 4024,
-      "durationS": 487
+      "durationS": 493
     },
     "adullam-riehen__adullam-basel": {
       "distanceM": 7623,
@@ -124,8 +124,8 @@
       "durationS": 1039
     },
     "adullam-riehen__usb": {
-      "distanceM": 7313,
-      "durationS": 909
+      "distanceM": 7314,
+      "durationS": 910
     },
     "adullam-riehen__viollier-allschwil": {
       "distanceM": 10660,
@@ -188,7 +188,7 @@
       "durationS": 715
     },
     "bethesda__usb": {
-      "distanceM": 7189,
+      "distanceM": 7190,
       "durationS": 676
     },
     "bethesda__viollier-allschwil": {
@@ -252,7 +252,7 @@
       "durationS": 673
     },
     "claraspital__usb": {
-      "distanceM": 3413,
+      "distanceM": 3414,
       "durationS": 487
     },
     "claraspital__viollier-allschwil": {
@@ -261,7 +261,7 @@
     },
     "felix-platter__adullam-basel": {
       "distanceM": 1400,
-      "durationS": 224
+      "durationS": 230
     },
     "felix-platter__adullam-riehen": {
       "distanceM": 8406,
@@ -316,7 +316,7 @@
       "durationS": 284
     },
     "felix-platter__usb": {
-      "distanceM": 1788,
+      "distanceM": 1789,
       "durationS": 300
     },
     "felix-platter__viollier-allschwil": {
@@ -324,8 +324,8 @@
       "durationS": 296
     },
     "ksbl-bruderholz__adullam-basel": {
-      "distanceM": 5622,
-      "durationS": 755
+      "distanceM": 5669,
+      "durationS": 759
     },
     "ksbl-bruderholz__adullam-riehen": {
       "distanceM": 11570,
@@ -380,8 +380,8 @@
       "durationS": 953
     },
     "ksbl-bruderholz__usb": {
-      "distanceM": 5754,
-      "durationS": 778
+      "distanceM": 5755,
+      "durationS": 779
     },
     "ksbl-bruderholz__viollier-allschwil": {
       "distanceM": 6765,
@@ -444,7 +444,7 @@
       "durationS": 1279
     },
     "ksbl-liestal__usb": {
-      "distanceM": 19814,
+      "distanceM": 19815,
       "durationS": 1241
     },
     "ksbl-liestal__viollier-allschwil": {
@@ -508,8 +508,8 @@
       "durationS": 404
     },
     "matthea__usb": {
-      "distanceM": 890,
-      "durationS": 139
+      "distanceM": 891,
+      "durationS": 140
     },
     "matthea__viollier-allschwil": {
       "distanceM": 4956,
@@ -517,7 +517,7 @@
     },
     "merian-iselin__adullam-basel": {
       "distanceM": 1652,
-      "durationS": 287
+      "durationS": 292
     },
     "merian-iselin__adullam-riehen": {
       "distanceM": 10020,
@@ -572,8 +572,8 @@
       "durationS": 472
     },
     "merian-iselin__usb": {
-      "distanceM": 1965,
-      "durationS": 364
+      "distanceM": 1966,
+      "durationS": 365
     },
     "merian-iselin__viollier-allschwil": {
       "distanceM": 3154,
@@ -581,7 +581,7 @@
     },
     "rehab-basel__adullam-basel": {
       "distanceM": 2761,
-      "durationS": 414
+      "durationS": 420
     },
     "rehab-basel__adullam-riehen": {
       "distanceM": 9112,
@@ -636,8 +636,8 @@
       "durationS": 161
     },
     "rehab-basel__usb": {
-      "distanceM": 3073,
-      "durationS": 427
+      "distanceM": 3074,
+      "durationS": 428
     },
     "rehab-basel__viollier-allschwil": {
       "distanceM": 4021,
@@ -700,7 +700,7 @@
       "durationS": 650
     },
     "schmerzklinik__usb": {
-      "distanceM": 2453,
+      "distanceM": 2454,
       "durationS": 400
     },
     "schmerzklinik__viollier-allschwil": {
@@ -764,7 +764,7 @@
       "durationS": 1069
     },
     "sonnhalde__usb": {
-      "distanceM": 7340,
+      "distanceM": 7341,
       "durationS": 940
     },
     "sonnhalde__viollier-allschwil": {
@@ -828,7 +828,7 @@
       "durationS": 388
     },
     "ukbb__usb": {
-      "distanceM": 216,
+      "distanceM": 217,
       "durationS": 43
     },
     "ukbb__viollier-allschwil": {
@@ -892,8 +892,8 @@
       "durationS": 654
     },
     "unilabs-basel__usb": {
-      "distanceM": 2477,
-      "durationS": 403
+      "distanceM": 2478,
+      "durationS": 404
     },
     "unilabs-basel__viollier-allschwil": {
       "distanceM": 5175,
@@ -901,7 +901,7 @@
     },
     "upk__adullam-basel": {
       "distanceM": 2658,
-      "durationS": 396
+      "durationS": 402
     },
     "upk__adullam-riehen": {
       "distanceM": 9010,
@@ -956,7 +956,7 @@
       "durationS": 702
     },
     "upk__usb": {
-      "distanceM": 2971,
+      "distanceM": 2972,
       "durationS": 410
     },
     "upk__viollier-allschwil": {
@@ -981,7 +981,7 @@
     },
     "usb__felix-platter": {
       "distanceM": 2226,
-      "durationS": 312
+      "durationS": 318
     },
     "usb__ksbl-bruderholz": {
       "distanceM": 5842,
@@ -1025,11 +1025,11 @@
     },
     "usb__viollier-allschwil": {
       "distanceM": 4578,
-      "durationS": 581
+      "durationS": 587
     },
     "viollier-allschwil__adullam-basel": {
       "distanceM": 3702,
-      "durationS": 481
+      "durationS": 487
     },
     "viollier-allschwil__adullam-riehen": {
       "distanceM": 10654,
@@ -1088,7 +1088,7 @@
       "durationS": 569
     },
     "viollier-allschwil__usb": {
-      "distanceM": 4089,
+      "distanceM": 4090,
       "durationS": 557
     }
   }
