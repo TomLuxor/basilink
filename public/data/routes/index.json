@@ -1,7 +1,7 @@
 {
   "provider": "openrouteservice, profile driving-car",
   "attribution": "© openrouteservice.org by HeiGIT | Map data © OpenStreetMap contributors",
-  "computedOn": "2026-12-01",
+  "computedOn": "2027-01-01",
   "routes": {
     "adullam-basel__adullam-riehen": {
       "distanceM": 7714,
@@ -160,8 +160,8 @@
       "durationS": 596
     },
     "bethesda__merian-iselin": {
-      "distanceM": 4751,
-      "durationS": 755
+      "distanceM": 4588,
+      "durationS": 764
     },
     "bethesda__rehab-basel": {
       "distanceM": 8125,
@@ -224,8 +224,8 @@
       "durationS": 357
     },
     "claraspital__merian-iselin": {
-      "distanceM": 5194,
-      "durationS": 768
+      "distanceM": 5095,
+      "durationS": 787
     },
     "claraspital__rehab-basel": {
       "distanceM": 6036,
@@ -472,8 +472,8 @@
       "durationS": 336
     },
     "matthea__ksbl-bruderholz": {
-      "distanceM": 6289,
-      "durationS": 861
+      "distanceM": 6449,
+      "durationS": 868
     },
     "matthea__ksbl-liestal": {
       "distanceM": 17221,
@@ -644,8 +644,8 @@
       "durationS": 551
     },
     "schmerzklinik__adullam-basel": {
-      "distanceM": 2369,
-      "durationS": 381
+      "distanceM": 2594,
+      "durationS": 418
     },
     "schmerzklinik__adullam-riehen": {
       "distanceM": 7323,
@@ -660,12 +660,12 @@
       "durationS": 474
     },
     "schmerzklinik__felix-platter": {
-      "distanceM": 3513,
-      "durationS": 456
+      "distanceM": 3562,
+      "durationS": 470
     },
     "schmerzklinik__ksbl-bruderholz": {
-      "distanceM": 4592,
-      "durationS": 581
+      "distanceM": 4843,
+      "durationS": 631
     },
     "schmerzklinik__ksbl-liestal": {
       "distanceM": 15442,
@@ -676,36 +676,36 @@
       "durationS": 466
     },
     "schmerzklinik__merian-iselin": {
-      "distanceM": 2646,
-      "durationS": 393
+      "distanceM": 2695,
+      "durationS": 407
     },
     "schmerzklinik__rehab-basel": {
-      "distanceM": 4963,
-      "durationS": 668
+      "distanceM": 5012,
+      "durationS": 682
     },
     "schmerzklinik__sonnhalde": {
       "distanceM": 7543,
       "durationS": 974
     },
     "schmerzklinik__ukbb": {
-      "distanceM": 2837,
-      "durationS": 452
+      "distanceM": 3062,
+      "durationS": 489
     },
     "schmerzklinik__unilabs-basel": {
       "distanceM": 837,
       "durationS": 146
     },
     "schmerzklinik__upk": {
-      "distanceM": 4861,
-      "durationS": 650
+      "distanceM": 4910,
+      "durationS": 664
     },
     "schmerzklinik__usb": {
-      "distanceM": 2454,
-      "durationS": 400
+      "distanceM": 2679,
+      "durationS": 437
     },
     "schmerzklinik__viollier-allschwil": {
-      "distanceM": 5152,
-      "durationS": 655
+      "distanceM": 5201,
+      "durationS": 668
     },
     "sonnhalde__adullam-basel": {
       "distanceM": 7650,
@@ -836,8 +836,8 @@
       "durationS": 553
     },
     "unilabs-basel__adullam-basel": {
-      "distanceM": 2392,
-      "durationS": 384
+      "distanceM": 2737,
+      "durationS": 438
     },
     "unilabs-basel__adullam-riehen": {
       "distanceM": 6725,
@@ -852,12 +852,12 @@
       "durationS": 384
     },
     "unilabs-basel__felix-platter": {
-      "distanceM": 3537,
-      "durationS": 459
+      "distanceM": 3706,
+      "durationS": 490
     },
     "unilabs-basel__ksbl-bruderholz": {
-      "distanceM": 4615,
-      "durationS": 584
+      "distanceM": 4986,
+      "durationS": 652
     },
     "unilabs-basel__ksbl-liestal": {
       "distanceM": 15365,
@@ -868,12 +868,12 @@
       "durationS": 376
     },
     "unilabs-basel__merian-iselin": {
-      "distanceM": 2669,
-      "durationS": 397
+      "distanceM": 2839,
+      "durationS": 428
     },
     "unilabs-basel__rehab-basel": {
-      "distanceM": 4986,
-      "durationS": 671
+      "distanceM": 5155,
+      "durationS": 702
     },
     "unilabs-basel__schmerzklinik": {
       "distanceM": 365,
@@ -884,20 +884,20 @@
       "durationS": 884
     },
     "unilabs-basel__ukbb": {
-      "distanceM": 2860,
-      "durationS": 455
+      "distanceM": 3205,
+      "durationS": 509
     },
     "unilabs-basel__upk": {
-      "distanceM": 4884,
-      "durationS": 654
+      "distanceM": 5053,
+      "durationS": 685
     },
     "unilabs-basel__usb": {
-      "distanceM": 2478,
-      "durationS": 404
+      "distanceM": 2823,
+      "durationS": 458
     },
     "unilabs-basel__viollier-allschwil": {
-      "distanceM": 5175,
-      "durationS": 658
+      "distanceM": 5344,
+      "durationS": 689
     },
     "upk__adullam-basel": {
       "distanceM": 2658,
